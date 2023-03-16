@@ -11,3 +11,15 @@
 4. Give your copy a name and click "Create repository from template"
 
 ![image](https://user-images.githubusercontent.com/52646388/225716822-db0fa346-f8cd-411e-bd44-73005cfa672a.png)
+
+# Check your new repository
+
+1. Log into github
+
+2. Go to your github landing page "profile picture (top right)" > "your repositories" 
+
+![image](https://user-images.githubusercontent.com/52646388/225717635-ed12fdb1-0089-42fa-bfc3-af80ffe1f738.png)
+
+3. Select your personal site
+
+![image](https://user-images.githubusercontent.com/52646388/225717745-40417c69-08d9-41a4-96c7-27c3fe53f48f.png)
