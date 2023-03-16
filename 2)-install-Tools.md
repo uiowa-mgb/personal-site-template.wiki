@@ -16,6 +16,8 @@ Note: gitkraken has paid features. They aren't needed for this project.
 
 ![image](https://user-images.githubusercontent.com/52646388/225720477-37eeb94b-387a-497a-9dda-0326cce2c5d2.png)
 
+3. Open link
+
 ![image](https://user-images.githubusercontent.com/52646388/225720565-cf24777b-a14a-45c3-8cab-39e47c955b06.png)
 
 
