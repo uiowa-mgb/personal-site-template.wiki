@@ -16,4 +16,10 @@ Note: gitkraken has paid features. They aren't needed for this project.
 
 * [github desktop](https://desktop.github.com/)
 
+## Hard (more powerful)
+
+* [git](https://git-scm.com)
+
+
+
 Note: I can't provide screenshots for mac
