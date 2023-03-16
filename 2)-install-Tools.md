@@ -22,3 +22,8 @@ Note: I can't provide screenshots for mac
 
 * [git](https://git-scm.com)
 
+# (Optional if you want to preview your site) Install Hugo 
+
+Details at the [Hugo site](https://gohugo.io/installation/) make sure you install ```hugo-extended```
+
+
