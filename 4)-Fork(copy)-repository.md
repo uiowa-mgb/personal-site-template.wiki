@@ -23,3 +23,14 @@
 3. Select your personal site
 
 ![image](https://user-images.githubusercontent.com/52646388/225717745-40417c69-08d9-41a4-96c7-27c3fe53f48f.png)
+
+# Configure deploy branch
+
+By default our action builds the website in a branch called `gh-pages` we need to tell github about this. So navigate to the repository settings 
+![settings](https://user-images.githubusercontent.com/46689793/226737985-ab3db73e-6d62-483a-8ae7-69ad5c23884e.png)
+Navigate to the pages tab
+![pages](https://user-images.githubusercontent.com/46689793/226738227-9503e7ee-7acd-4e89-b364-116a4c9c0492.png)
+Make sure the source is `deploy from branch` and the branch is `gh-pages`
+![branch](https://user-images.githubusercontent.com/46689793/226738588-b80617f3-cb23-4f17-96b0-d5ae77bc3893.png)
+
+
