@@ -6,6 +6,10 @@ If you want a custom domain name and the ability to edit things locally on your
 computer there are a couple more steps. Oh and it will cost $10 a year for the
 domain name.
 
+Can't figure out how to do something? [Ask a question](https://github.com/uiowa-mgb/personal-site-template/issues/new?assignees=&labels=question&template=question.md&title=Question%3A+How+to...).
+
+Did something not work? [Raise an issue](https://github.com/uiowa-mgb/personal-site-template/issues/new?assignees=&labels=&template=bug_report.md&title=).
+
 ## Setup
 
 1. [Make accounts](make-accounts)
