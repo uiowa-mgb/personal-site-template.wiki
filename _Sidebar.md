@@ -8,4 +8,5 @@
 
 # Configuration
 
+- [Changing personal info](change-personal-info)
 - [Changing the colors](changing-the-colors)

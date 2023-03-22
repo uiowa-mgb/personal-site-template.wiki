@@ -20,4 +20,5 @@ Did something not work? [Raise an issue](https://github.com/uiowa-mgb/personal-s
 
 ## Configuration
 
+- [Changing personal info](change-personal-info)
 - [Changing the colors](changing-the-colors)
