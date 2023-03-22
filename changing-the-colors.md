@@ -21,3 +21,14 @@ So for instance if you wanted to go with the [official uiowa colors](https://bra
 ```
 
 I haven't tried this color scheme it is quite possibly ugly. It is just an example.
+
+## What if I want my sidebar to have a different font color?
+
+Add this to the bottom of the `theme.css` file. You can do this to override any
+property you want not just text color.
+
+```css
+#sideNav {
+  --r-font  :#fff;
+}
+```
