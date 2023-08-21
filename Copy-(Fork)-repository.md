@@ -1,4 +1,4 @@
-# Fork 
+# Copy (Fork) 
 
 1. Log into github 
 
