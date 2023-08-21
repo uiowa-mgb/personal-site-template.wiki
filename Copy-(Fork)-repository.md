@@ -26,7 +26,9 @@
 
 # Configure deploy branch
 
-1. By default our action builds the website in a branch called `gh-pages` we need to tell github about this. So navigate to the repository settings 
+By default our action builds the website in a branch called `gh-pages` we need to tell github about this. 
+
+1. So navigate to the repository settings 
 ![settings](https://user-images.githubusercontent.com/46689793/226737985-ab3db73e-6d62-483a-8ae7-69ad5c23884e.png)
 ---
 2. Navigate to the pages tab
