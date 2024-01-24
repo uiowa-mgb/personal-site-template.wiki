@@ -14,7 +14,7 @@ Did something not work? [Raise an issue](https://github.com/uiowa-mgb/personal-s
 
 1. [Make accounts](make-accounts)
 2. [Install tools](install-tools)
-3. [Purchase domain and set up DNS](purchase-domain-and-set-up-DNS)
+3. [Purchase domain and set up DNS (optional)](purchase-domain-and-set-up-DNS)
 4. [Fork (copy) the repo](fork-repository)
 5. [Pull repo](pull-repo)
 
