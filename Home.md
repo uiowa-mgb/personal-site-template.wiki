@@ -13,12 +13,18 @@ Did something not work? [Raise an issue](https://github.com/uiowa-mgb/personal-s
 ## Setup
 
 1. [Make accounts](make-accounts)
-2. [Install tools](install-tools)
-3. [Purchase domain and set up DNS (optional)](purchase-domain-and-set-up-DNS)
-4. [Fork (copy) the repo](fork-repository)
+2. [Purchase domain and set up DNS (optional)](purchase-domain-and-set-up-DNS)
+3. [Fork (copy) the repo](fork-repository)
+
+### Edit on PC
+4. [Install tools](install-tools)
 5. [Pull repo](pull-repo)
+
+
+### Edit in Browser
+4. Start up codespace
+5. install extensions
 
 ## Configuration
 
-- [Changing personal info](change-personal-info)
-- [Changing the colors](changing-the-colors)
+- sections
