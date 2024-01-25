@@ -1,1 +1,1 @@
-,
+You can play with these options. Changing them isn't supported at the moment. Please ask in a discussion. 
