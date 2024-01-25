@@ -154,7 +154,7 @@ will hide the about me section of the landing page
 ```
 ### main
 
-This controls the
+This is a list that lets you link to other pages or collections of pages. Each list item will appear in the navbar. Additionally allows you to configure a dropdown menu in the navbar.
 
 ```YAML
   navbar:
@@ -172,22 +172,62 @@ This controls the
               name: Extras
               children:
                   - identifier: Blog
-                  title: Blog
-                  name: Blog
-                  url: /blog
+                    title: Blog
+                    name: Blog
+                    url: /blog
                   - identifier: "???"
-                  title: "???"
-                  name: "???"
-                  url: /another_section
+                    title: "???"
+                    name: "???"
+                    url: /another_section
 
 ```
+
+#### List entry
+
+Each list entry has 3 required and 2 optional fields.
+
+##### Required 
+
+* Identifier - is the unique list identifier. Must be unique.
+* Name - Is the string to be displayed in the navbar.
+* title - The hover text for the navbar item (Example dropdown menu)
+![image](https://github.com/uiowa-mgb/personal-site-template/assets/52646388/219ea679-75d6-450e-847a-4bdf4f7d5a91)
+* url - When the navbar entry should link to. Note: this is only configured if the optional children list is not set. 
+
+
+```YAML
+- identifier: Publications
+  name: Publications
+  title: Publications
+  url: /publications
+```
+
+##### Optional 
+
+Optionally the list item can be configured as a dropdown by including a "children" list of navbar entries. Note: A dropdown can only be one level deap.
+
+```YAML
+#Dropdown menu
+- identifier: dropdown
+    title: Example dropdown menu
+    name: Extras
+    children:
+        - identifier: Blog
+        title: Blog
+        name: Blog
+        url: /blog
+        - identifier: "???"
+        title: "???"
+        name: "???"
+        url: /another_section
+```
+
 
 
 ***
 # Configuration
 
+True and false fields should be configured to true or false. 
 
+The menus.main list should be configured as a valid YAML list.
 
-![image](https://github.com/uiowa-mgb/personal-site-template/assets/52646388/219ea679-75d6-450e-847a-4bdf4f7d5a91)
-
-![image](https://github.com/uiowa-mgb/personal-site-template/assets/52646388/8252c373-c0f7-49bc-a5b6-6bb3fcf59202)
