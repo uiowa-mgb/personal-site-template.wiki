@@ -22,9 +22,19 @@ Did something not work? [Raise an issue](https://github.com/uiowa-mgb/personal-s
 
 
 ### Edit in Browser
-4. Start up codespace
-5. install extensions
+1. [Start up codespace and install extensions](start-a-codespace)
 
 ## Configuration
 
-- sections
+Configuring the personal site breaks down into two sections the first is to configure the landing page, the second is adding additional "posts"/"content sections".
+
+When you first navigate to [https://personal.mathgradboard.com](https://personal.mathgradboard.com) you will be presented with the landing page. The landing page is intended to give a reader a summery of yourself. The configuration for the landing page happens mostly in the `conf.yaml` file. Documentation for modifying the landing page content can be found in the [changing personal info wiki entry](changing-personal-info).
+
+The second class of configurable data is "posts" and "content sections". Some examples of what "content sections" look like on a website can be found at:
+- [https://personal.mathgradboard.com/publications/](https://personal.mathgradboard.com/publications/)
+- [https://personal.mathgradboard.com/blog/](https://personal.mathgradboard.com/blog/)
+- [https://personal.mathgradboard.com/another_section/](https://personal.mathgradboard.com/another_section/)
+
+with the posts being the content on a page, an example can be found at [https://personal.mathgradboard.com/publications/talk1/](https://personal.mathgradboard.com/publications/talk1/).
+
+Information on configuring/creating "posts"/"content sections" can be found at [the wiki entry for pages/content sections](pages-and-content-sections).
