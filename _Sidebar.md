@@ -4,13 +4,12 @@
 2. [Purchase domain and set up DNS (optional)](purchase-domain-and-set-up-DNS)
 3. [Fork (copy) the repo](Copy-(Fork)-repository)
 
+## Edit in Browser (suggested)
+4. [Start up codespace and install extensions](start-a-codespace)
+
 ## Edit on PC
 4. [Install tools](install-tools)
 5. [Pull repo](pull-repo)
-
-
-## Edit in Browser
-1. [Start up codespace and install extensions](start-a-codespace)
 
 # Configuration
 
