@@ -1,1 +1,1 @@
-.
+![image](https://github.com/uiowa-mgb/personal-site-template/assets/52646388/13fe7ea9-4b13-4d5d-90dc-16563fed5856)
