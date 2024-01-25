@@ -4,13 +4,13 @@
 
 2. go to [personal-site-template](https://github.com/uiowa-mgb/personal-site-template)
 
-3. On the top right of the file list click "Use as template" > "create a new repository" . 
+3. On the top right of the file list click "fork" > "create a new fork" . 
 
-![image](https://user-images.githubusercontent.com/52646388/225716381-845d058c-a8b6-4c62-9861-0d5626496b21.png)
+![image](https://github.com/uiowa-mgb/personal-site-template/assets/52646388/c422a513-964e-45e2-a469-4e040dbaf280)
 
-4. Give your copy a name and click "Create repository from template"
+4. Give your copy a name and description then click "Create fork"
 
-![image](https://user-images.githubusercontent.com/52646388/225716822-db0fa346-f8cd-411e-bd44-73005cfa672a.png)
+![image](https://github.com/uiowa-mgb/personal-site-template/assets/52646388/d70bf9b7-643b-4938-af9c-66d86a325c99)
 
 # Check your new repository
 
