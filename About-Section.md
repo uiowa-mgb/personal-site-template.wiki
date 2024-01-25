@@ -1,4 +1,4 @@
-When editing be careful to write correctly formatted YAML. In YAML indentation matters. A short intro to YAML can be found @@@here
+When editing be careful to write correctly formatted YAML. In YAML indentation matters. A short intro to YAML can be found [here](https://github.com/uiowa-mgb/personal-site-template/wiki/YAML).
 
 ***
 
@@ -53,7 +53,7 @@ A string displayed at the top of the section. Reference image.
 
 ## image
 
-An image to display to the left of the content. Note: The leading ```#``` must be remove to enable image. 
+An image to display to the left of the content. Note: The leading ```#``` must be remove to enable image.
 
 ```YAML
   about:
@@ -125,7 +125,7 @@ A list of strings to be displayed as skills.
 ```YAML
   about:
     ...
-    skills: 
+    skills:
       ...
       items:
         - "Triangles"

@@ -1,4 +1,4 @@
-When editing be careful to write correctly formatted YAML. In YAML indentation matters. A short intro to YAML can be found @@@here
+When editing be careful to write correctly formatted YAML. In YAML indentation matters. A short intro to YAML can be found [here](https://github.com/uiowa-mgb/personal-site-template/wiki/YAML).
 
 ***
 
@@ -186,13 +186,13 @@ This is a list that lets you link to other pages or collections of pages. Each l
 
 Each list entry has 3 required and 2 optional fields.
 
-##### Required 
+##### Required
 
 * Identifier - is the unique list identifier. Must be unique.
 * Name - Is the string to be displayed in the navbar.
 * title - The hover text for the navbar item (Example dropdown menu)
 ![image](https://github.com/uiowa-mgb/personal-site-template/assets/52646388/219ea679-75d6-450e-847a-4bdf4f7d5a91)
-* url - When the navbar entry should link to. Note: this is only configured if the optional children list is not set. 
+* url - When the navbar entry should link to. Note: this is only configured if the optional children list is not set.
 
 
 ```YAML
@@ -202,7 +202,7 @@ Each list entry has 3 required and 2 optional fields.
   url: /publications
 ```
 
-##### Optional 
+##### Optional
 
 Optionally the list item can be configured as a dropdown by including a "children" list of navbar entries. Note: A dropdown can only be one level deap.
 
@@ -227,7 +227,7 @@ Optionally the list item can be configured as a dropdown by including a "childre
 ***
 # Configuration
 
-True and false fields should be configured to true or false. 
+True and false fields should be configured to true or false.
 
 The menus.main list should be configured as a valid YAML list.
 

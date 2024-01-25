@@ -1,8 +1,8 @@
-When editing be careful to write correctly formatted YAML. In YAML indentation matters. A short intro to YAML can be found @@@here
+When editing be careful to write correctly formatted YAML. In YAML indentation matters. A short intro to YAML can be found [here](https://github.com/uiowa-mgb/personal-site-template/wiki/YAML).
 
 ***
 
-# Description 
+# Description
 The base URL field tells hugo what the beginning of a url on your page should look like. For example if you configure:
 ```YAML
 baseURL: "example.com"
@@ -13,7 +13,7 @@ http://example.com/blog
 ```
 
 ***
-# Configuration 
+# Configuration
 
 ## Free option
 

@@ -1,4 +1,4 @@
-When editing be careful to write correctly formatted YAML. In YAML indentation matters. A short intro to YAML can be found @@@here
+When editing be careful to write correctly formatted YAML. In YAML indentation matters. A short intro to YAML can be found [here](https://github.com/uiowa-mgb/personal-site-template/wiki/YAML).
 
 ***
 
@@ -95,7 +95,7 @@ Image to display to the right of the strings. Configure as a valid path.
 hero:
     ...
     image: images/Pythagoras.jpeg
-    
+
 ```
 
 ## roundImage
