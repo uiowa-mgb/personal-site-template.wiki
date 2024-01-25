@@ -6,7 +6,7 @@ When editing be careful to write correctly formatted YAML. In YAML indentation m
 
 The experience section is the fourth section displayed on the landing page. It's intended to list work experiance attained or in progress.
 
-@@@
+![image](https://github.com/uiowa-mgb/personal-site-template/assets/52646388/0bd08e1e-0385-4365-8802-ce48ba22afb5)
 
 ```YAML
   experience:
