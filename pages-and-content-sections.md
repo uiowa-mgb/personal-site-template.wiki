@@ -26,6 +26,10 @@ If you want to create a content section all you need to do is create a directory
 Note that by default new content sections aren't included in the menu bar. They must be configured in the `config.yaml > navbar` section. Info found in the related [Navbar](Navbar-Section) article. 
 
 
+## removing
+
+To remove a content section you can delete the `<section name>` directory. 
+
 # Page
 
 A page is a discrete page on the site. Each content section in the template has a number of pages, a useful pages to reference is 
@@ -35,4 +39,9 @@ A page is a discrete page on the site. Each content section in the template has 
 ## Creation 
 
 To create a page in `<section name>` you need to create a directory with the name `<page name>` under `<section name>`. Inside the new `<page name>` directory you should create a file named `index.md`. Including this document tells hugo that this is a content directory. The new `index.md` is a markdown document that will contain all of the content of the new page. In the template reference `content/publications/talk1/index.md` for an example. For a guide on writing markdown reference [https://www.markdownguide.org](https://www.markdownguide.org). If you would like to include images or other content onto this page you can include it in the `<page name>` directory. 
+
+
+## removing
+
+To remove a page you can delete the `<page name>` directory. 
 
