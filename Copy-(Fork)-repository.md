@@ -12,7 +12,8 @@
 
 ![image](https://github.com/uiowa-mgb/personal-site-template/assets/52646388/d70bf9b7-643b-4938-af9c-66d86a325c99)
 
-# Check your new repository
+
+# Checkout your new repository
 
 1. Log into github
 
@@ -23,6 +24,11 @@
 3. Select your personal site
 
 ![image](https://user-images.githubusercontent.com/52646388/225717745-40417c69-08d9-41a4-96c7-27c3fe53f48f.png)
+
+4. Select the tab "actions" then click "I understand my workflows, go ahead and enable them."
+
+![image](https://github.com/uiowa-mgb/personal-site-template/assets/52646388/2146e8bd-ae4f-46be-b91c-f1d85f8097d3)
+
 
 # Configure deploy branch
 
