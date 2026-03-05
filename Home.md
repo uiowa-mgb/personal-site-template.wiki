@@ -27,7 +27,7 @@ Did something not work? [Raise an issue](https://github.com/uiowa-mgb/personal-s
 
 Configuring the personal site breaks down into two sections the first is to configure the landing page, the second is adding additional "posts"/"content sections".
 
-When you first navigate to [https://personal.mathgradboard.com](https://personal.mathgradboard.com) you will be presented with the landing page. The landing page is intended to give a reader a summery of yourself. The configuration for the landing page happens mostly in the `conf.yaml` file. Documentation for modifying the landing page content can be found in the [changing personal info wiki entry](change-personal-info).
+When you first navigate to [https://personal.mathgradboard.com](https://personal.mathgradboard.com) you will be presented with the landing page. The landing page is intended to give a reader a summary of yourself. The configuration for the landing page happens mostly in the `conf.yaml` file. Documentation for modifying the landing page content can be found in the [changing personal info wiki entry](change-personal-info).
 
 The second class of configurable data is "posts" and "content sections". Some examples of what "content sections" look like on a website can be found at:
 - [https://personal.mathgradboard.com/publications/](https://personal.mathgradboard.com/publications/)
